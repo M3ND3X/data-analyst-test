@@ -1,0 +1,11 @@
+user_legacy_id,account_created,user_status,avg_transaction_amt,total_txns,last_login,verification_status,notes
+U1001|2023-03-15|active|985.50|47|2024-01-20 16:45:22|verified|NULL
+U1002,2023-06-22,ACTIVE,1245.75,52,2024-01-21 09:30:15,VERIFIED,frequent_high_value
+U1003|2023-01-10|Active|1890.33|38|2024-01-20 15:45:09|verified|location_changes_noted
+U1004,2023-09-05,active,875.25,29,2024-01-16 17:12:44,pending,
+U1005|2023-11-18|ACTIVE|45.67|103|2024-01-20 14:33:21|Verified|low_value_high_frequency
+U1006,2023-02-28,active,125.40,67,2024-01-21 12:45:18,verified,NULL
+U1007|2023-07-14|active|195.80|44|2024-01-18 15:55:33|VERIFIED|
+U1008,2023-04-09,Active,622.50,31,2024-01-19 09:52:27,verified,new_device_recently
+U1009|2023-10-21|ACTIVE|85.33|88|2024-01-19 13:42:15|Verified|NULL
+U1010,2023-05-30,suspended,3100.00,12,2024-01-20 09:45:18,pending,high_risk_flagged
